@@ -1,9 +1,10 @@
 import "./About.css"
 import girl from "../../assets/girl.svg"
 
+
 const About = () => {
     return (
-        <section className="about">
+        <section className="about" id="about">
             <div className="about__content">
                 <h2 className="about__title">Sobre mi</h2>
                 <p className="about__paragraph">Soy desarrollador</p>
