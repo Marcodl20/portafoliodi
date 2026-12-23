@@ -1,0 +1,13 @@
+.login__container{
+    background-color: #0f172a; 
+    color: white;             
+    min-height: 100vh;        
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Link {
+    color: #38bdf8;        
+}
